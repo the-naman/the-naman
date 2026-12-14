@@ -39,6 +39,7 @@ One end-to-end **Databricks lakehouse** for a healthcare group and the lender it
 - **Real time:** Kafka → Structured Streaming → 10-minute windows → a failed-payment alert, mailed once
 - **Release safety:** dev → test → prod by pull request with approvals, 10 checks, tests and CodeQL; Asset Bundles validated in CI
 - **Performance:** prod daily runs cut from 11–14 min to 7–10 min after measured tuning
+- **Live:** [lh.kumarnaman.com](https://lh.kumarnaman.com) shows the lakehouse at work right now: both flows in 3D with each stage's live state and times (counts only)
 
 **Get both projects**
 
@@ -46,7 +47,7 @@ One end-to-end **Databricks lakehouse** for a healthcare group and the lender it
 git clone --recurse-submodules https://github.com/the-naman/bhg-fqf-lakehouse.git
 ```
 
-Read more: [Plain-language walkthrough with diagrams](https://kumarnaman.com/blog/databricks-lakehouse-explained) · [Portfolio](https://kumarnaman.com)
+Read more: [Plain-language walkthrough with diagrams](https://kumarnaman.com/blog/databricks-lakehouse-explained) · [Lakehouse live (lh.kumarnaman.com)](https://lh.kumarnaman.com) · [Portfolio](https://kumarnaman.com)
 
 Column masks, keyed tokens, row filters and service principals throughout; secrets only in GitHub secrets and Databricks secret scopes. All data is synthetic.
 <sub>Hover any box for details on the [live dashboard](https://the-naman.github.io/the-naman/).</sub>

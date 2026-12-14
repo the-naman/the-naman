@@ -61,9 +61,11 @@ project:
     - "**Real time:** Kafka → Structured Streaming → 10-minute windows → a failed-payment alert, mailed once"
     - "**Release safety:** dev → test → prod by pull request with approvals, 10 checks, tests and CodeQL; Asset Bundles validated in CI"
     - "**Performance:** prod daily runs cut from 11–14 min to 7–10 min after measured tuning"
+    - "**Live:** [lh.kumarnaman.com](https://lh.kumarnaman.com) shows the lakehouse at work right now: both flows in 3D with each stage's live state and times (counts only)"
   clone: "git clone --recurse-submodules https://github.com/the-naman/bhg-fqf-lakehouse.git"
   links:
     - {name: "Plain-language walkthrough with diagrams", url: "https://kumarnaman.com/blog/databricks-lakehouse-explained"}
+    - {name: "Lakehouse live (lh.kumarnaman.com)", url: "https://lh.kumarnaman.com"}
     - {name: Portfolio, url: "https://kumarnaman.com"}
   note: "Column masks, keyed tokens, row filters and service principals throughout; secrets only in GitHub secrets and Databricks secret scopes. All data is synthetic."
 
